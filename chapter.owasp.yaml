@@ -1,0 +1,23 @@
+leaders:
+  - name: Victor Ruiz
+    email: victor.ruiz@owasp.org
+    github: vruiz-silikn
+  - name: Aimee Ruiz
+    email: aimee.ruiz@owasp.org
+location:
+  country: Mexico
+  country_code: MX
+  region: Querétaro
+  city: Querétaro
+  latitude: 20.8052225
+  longitude: -99.8837376
+name: OWASP Querétaro
+repositories:
+  - name: www-chapter-queretaro
+    url: https://github.com/OWASP/www-chapter-queretaro
+    description: OWASP Foundation Web Repository
+tags:
+  - custom-tag-1
+  - custom-tag-2
+  - custom-tag-3
+website: https://owasp.org/www-chapter-queretaro
